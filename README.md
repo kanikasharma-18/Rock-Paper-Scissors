@@ -66,6 +66,9 @@ npm install
 npm run dev  
 
 ---
+## Live Demo
+
+https://venerable-otter-05799c.netlify.app/
 
 ##  Repository Link
 
